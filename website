@@ -1,0 +1,1 @@
+cd "C:\Users\antho\OneDrive\Desktop\CLAUDE CODE\valley-view-barbers" && git remote add origin https://github.com/anthonychevez11/valley-view-barbers.git && git push -u origin main
